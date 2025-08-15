@@ -1,2 +1,2 @@
 # demo2
-first repository git class
+first repository git class.
